@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "discussionNumber": 24,
+    "url": "https://github.com/v-Kaniska244/images/discussions/24",
+    "updatedAt": "2026-11-30T16:10:13Z",
+    "retrievedAt": "2026-12-01T08:55:45Z",
+    "commentId": "20031098",
+    "commentUrl": "https://github.com/v-Kaniska244/images/discussions/24#discussioncomment-20031098"
+  },
+  "records": [
+    {
+      "id": "alpine-3.19",
+      "platform": "Alpine",
+      "version": "3.19",
+      "status": "eol",
+      "releaseDate": "2023-12",
+      "eolDate": "2025-11-01",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>[Alpine](https://alpinelinux.org/releases/)</s> | <s>3.19</s> | <s>Dec 2023</s> | <s>Nov 1, 2025 — EOL</s> | <s>No longer configured</s> |"
+    },
+    {
+      "id": "alpine-3.20",
+      "platform": "Alpine",
+      "version": "3.20",
+      "status": "eol",
+      "releaseDate": "2024-05",
+      "eolDate": "2026-04-01",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>Alpine</s> | <s>3.20</s> | <s>May 2024</s> | <s>Apr 1, 2026 — EOL</s> | <s>No longer configured</s> |"
+    },
+    {
+      "id": "alpine-3.21",
+      "platform": "Alpine",
+      "version": "3.21",
+      "status": "eol",
+      "releaseDate": "2024-12",
+      "eolDate": "2026-11-01",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-alpine", "variant": "3.21" }
+      ],
+      "evidence": "| Alpine | 3.21 | Dec 2024 | Nov 1, 2026 — EOL | Still configured in [`base-alpine`](https://github.com/devcontainers/images/tree/main/src/base-alpine); should be phased out |"
+    },
+    {
+      "id": "alpine-3.22",
+      "platform": "Alpine",
+      "version": "3.22",
+      "status": "supported",
+      "releaseDate": "2025-05",
+      "eolDate": "2027-05-01",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-alpine", "variant": "3.22" }
+      ],
+      "evidence": "| Alpine | 3.22 | May 2025 | May 1, 2027 | Configured: `base:alpine3.22` |"
+    },
+    {
+      "id": "alpine-3.23",
+      "platform": "Alpine",
+      "version": "3.23",
+      "status": "supported",
+      "releaseDate": "2025-12",
+      "eolDate": "2027-11-01",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-alpine", "variant": "3.23" }
+      ],
+      "evidence": "| Alpine | 3.23 | Dec 2025 | Nov 1, 2027 | Configured: `base:alpine3.23` |"
+    },
+    {
+      "id": "alpine-3.24",
+      "platform": "Alpine",
+      "version": "3.24",
+      "status": "supported",
+      "releaseDate": "2026-06",
+      "eolDate": "2028-06-01",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| Alpine | 3.24 | Jun 2026 | Jun 1, 2028 | Released upstream; not currently configured |"
+    },
+    {
+      "id": "alpine-3.25",
+      "platform": "Alpine",
+      "version": "3.25",
+      "status": "unknown",
+      "releaseDate": null,
+      "eolDate": null,
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| Alpine | 3.25 | Nov/Dec 2026 (planned) | Nov/Dec 2028 (projected) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "debian-11",
+      "platform": "Debian",
+      "version": "11 / bullseye",
+      "status": "eol",
+      "releaseDate": "2021-08",
+      "eolDate": "2026-08-31",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>[Debian](https://wiki.debian.org/DebianReleases)</s> | <s>11 / bullseye</s> | <s>Aug 2021</s> | <s>Aug 31, 2026 — Debian LTS ended</s> | <s>No longer configured for `base` or `cpp`</s> |"
+    },
+    {
+      "id": "debian-12",
+      "platform": "Debian",
+      "version": "12 / bookworm",
+      "status": "supported",
+      "releaseDate": "2023-06",
+      "eolDate": "2028-06-30",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-debian", "variant": "bookworm" },
+        { "image": "cpp", "variant": "bookworm" }
+      ],
+      "evidence": "| Debian | 12 / bookworm | Jun 2023 | Jun 30, 2028 — Debian LTS | Configured: `base:bookworm`, `cpp:bookworm` |"
+    },
+    {
+      "id": "debian-13",
+      "platform": "Debian",
+      "version": "13 / trixie",
+      "status": "supported",
+      "releaseDate": "2025-08",
+      "eolDate": "2030-06-30",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-debian", "variant": "trixie" },
+        { "image": "cpp", "variant": "trixie" }
+      ],
+      "evidence": "| Debian | 13 / trixie | Aug 2025 | Jun 30, 2030 — Debian LTS | Configured: `base:trixie`, `cpp:trixie` |"
+    },
+    {
+      "id": "debian-14",
+      "platform": "Debian",
+      "version": "14 / forky",
+      "status": "unknown",
+      "releaseDate": "2027",
+      "eolDate": "2032",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| [Debian](https://www.debian.org/releases/forky/) | 14 / forky | 2027 (planned; date not announced) | 2032 (projected, including LTS) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "ubuntu-20.04",
+      "platform": "Ubuntu",
+      "version": "20.04 / focal",
+      "status": "eol",
+      "releaseDate": "2020-04",
+      "eolDate": "2025",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>[Ubuntu](https://ubuntu.com/project/docs/release-team/list-of-releases/)</s> | <s>20.04 / focal</s> | <s>Apr 2020</s> | <s>Standard support ended in 2025</s> | <s>No longer configured for `base` or `cpp`</s> |"
+    },
+    {
+      "id": "ubuntu-22.04",
+      "platform": "Ubuntu",
+      "version": "22.04 / jammy",
+      "status": "supported",
+      "releaseDate": "2022-04",
+      "eolDate": "2027",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-ubuntu", "variant": "jammy" },
+        { "image": "cpp", "variant": "jammy" }
+      ],
+      "evidence": "| Ubuntu | 22.04 / jammy | Apr 2022 | 2027 — standard support | Configured: `base:jammy`, `cpp:jammy` |"
+    },
+    {
+      "id": "ubuntu-24.04",
+      "platform": "Ubuntu",
+      "version": "24.04 / noble",
+      "status": "supported",
+      "releaseDate": "2024-04",
+      "eolDate": "2029",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-ubuntu", "variant": "noble" },
+        { "image": "cpp", "variant": "noble" }
+      ],
+      "evidence": "| Ubuntu | 24.04 / noble | Apr 2024 | 2029 — standard support | Configured: `base:noble`, `cpp:noble` |"
+    },
+    {
+      "id": "ubuntu-26.04",
+      "platform": "Ubuntu",
+      "version": "26.04 / resolute",
+      "status": "supported",
+      "releaseDate": "2026-04",
+      "eolDate": "2031",
+      "eolEstimated": false,
+      "images": [
+        { "image": "base-ubuntu", "variant": "resolute" },
+        { "image": "cpp", "variant": "resolute" }
+      ],
+      "evidence": "| Ubuntu | 26.04 / resolute | Apr 2026 | 2031 — standard support | Configured: `base:resolute`, `cpp:resolute` |"
+    },
+    {
+      "id": "ubuntu-28.04",
+      "platform": "Ubuntu",
+      "version": "28.04 LTS",
+      "status": "unknown",
+      "releaseDate": "2028-04",
+      "eolDate": "2033",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| Ubuntu | 28.04 LTS | Apr 2028 (planned) | 2033 — standard support (projected) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "dotnet-8",
+      "platform": ".NET",
+      "version": "8 LTS",
+      "status": "eol",
+      "releaseDate": "2023-11",
+      "eolDate": "2026-11-10",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>[.NET](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core)</s> | <s>8 LTS</s> | <s>Nov 2023</s> | <s>Nov 10, 2026 — EOL</s> | <s>No longer configured</s> |"
+    },
+    {
+      "id": "dotnet-9",
+      "platform": ".NET",
+      "version": "9 STS",
+      "status": "eol",
+      "releaseDate": "2024-11",
+      "eolDate": "2026-11-10",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>.NET</s> | <s>9 STS</s> | <s>Nov 2024</s> | <s>Nov 10, 2026 — EOL</s> | <s>No longer configured</s> |"
+    },
+    {
+      "id": "dotnet-10",
+      "platform": ".NET",
+      "version": "10 LTS",
+      "status": "supported",
+      "releaseDate": "2025-11",
+      "eolDate": "2028-11-14",
+      "eolEstimated": false,
+      "images": [
+        { "image": "dotnet", "variant": "10.0-noble" },
+        { "image": "dotnet", "variant": "10.0-resolute" }
+      ],
+      "evidence": "| .NET | 10 LTS | Nov 2025 | Nov 14, 2028 | Configured: `dotnet:10.0-noble` and `dotnet:10.0-resolute` |"
+    },
+    {
+      "id": "dotnet-11",
+      "platform": ".NET",
+      "version": "11 STS",
+      "status": "supported",
+      "releaseDate": "2026-11",
+      "eolDate": "2028-11-14",
+      "eolEstimated": false,
+      "images": [
+        { "image": "dotnet", "variant": "11.0-resolute" }
+      ],
+      "evidence": "| .NET | 11 STS | Nov 2026 | Nov 14, 2028 | Configured: `dotnet:11.0-resolute` |"
+    },
+    {
+      "id": "dotnet-12",
+      "platform": ".NET",
+      "version": "12 LTS (planned)",
+      "status": "unknown",
+      "releaseDate": "2027-11",
+      "eolDate": "2030-11",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| .NET | 12 LTS (planned) | Nov 2027 (planned) | Nov 2030 (projected) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "go-1.25",
+      "platform": "Go",
+      "version": "1.25",
+      "status": "eol",
+      "releaseDate": "2025-08",
+      "eolDate": "2026-08-19",
+      "eolEstimated": false,
+      "images": [
+        { "image": "go", "variant": "1.25-trixie" },
+        { "image": "go", "variant": "1.25-bookworm" }
+      ],
+      "evidence": "| [Go](https://go.dev/doc/devel/release) | 1.25 | Aug 2025 | Aug 19, 2026 — EOL after Go 1.27 | Still configured in [`go`](https://github.com/devcontainers/images/tree/main/src/go); should be phased out |"
+    },
+    {
+      "id": "go-1.26",
+      "platform": "Go",
+      "version": "1.26",
+      "status": "supported",
+      "releaseDate": "2026-02",
+      "eolDate": null,
+      "eolEstimated": false,
+      "images": [
+        { "image": "go", "variant": "1.26-trixie" },
+        { "image": "go", "variant": "1.26-bookworm" }
+      ],
+      "evidence": "| Go | 1.26 | Feb 2026 | When Go 1.28 is released | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "go-1.27",
+      "platform": "Go",
+      "version": "1.27",
+      "status": "supported",
+      "releaseDate": "2026-08",
+      "eolDate": null,
+      "eolEstimated": false,
+      "images": [
+        { "image": "go", "variant": "1.27-trixie" },
+        { "image": "go", "variant": "1.27-bookworm" }
+      ],
+      "evidence": "| Go | 1.27 | Aug 2026 | When Go 1.29 is released | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "go-1.28",
+      "platform": "Go",
+      "version": "1.28",
+      "status": "unknown",
+      "releaseDate": "2027-02",
+      "eolDate": null,
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| Go | 1.28 | Feb 2027 (planned) | When Go 1.30 is released (projected) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "java-8",
+      "platform": "Java 8 / Temurin",
+      "version": "8 LTS",
+      "status": "supported",
+      "releaseDate": "2014-03",
+      "eolDate": "2030-12",
+      "eolEstimated": false,
+      "images": [
+        { "image": "java-8", "variant": "trixie" },
+        { "image": "java-8", "variant": "bookworm" }
+      ],
+      "evidence": "| [Java 8 / Temurin](https://adoptium.net/support/) | 8 LTS | Mar 2014 | Availability through at least Dec 2030 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "java-11",
+      "platform": "Microsoft Build of OpenJDK",
+      "version": "11 LTS",
+      "status": "supported",
+      "releaseDate": "2018-09",
+      "eolDate": "2027-09",
+      "eolEstimated": false,
+      "images": [
+        { "image": "java", "variant": "11-trixie" },
+        { "image": "java", "variant": "11-bookworm" }
+      ],
+      "evidence": "| [Microsoft Build of OpenJDK](https://learn.microsoft.com/en-us/java/openjdk/support) | 11 LTS | Sep 2018 | Earliest: Sep 2027 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "java-17",
+      "platform": "Microsoft Build of OpenJDK",
+      "version": "17 LTS",
+      "status": "supported",
+      "releaseDate": "2021-09",
+      "eolDate": "2027-09",
+      "eolEstimated": false,
+      "images": [
+        { "image": "java", "variant": "17-trixie" },
+        { "image": "java", "variant": "17-bookworm" }
+      ],
+      "evidence": "| Microsoft Build of OpenJDK | 17 LTS | Sep 2021 | Earliest: Sep 2027 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "java-21",
+      "platform": "Microsoft Build of OpenJDK",
+      "version": "21 LTS",
+      "status": "supported",
+      "releaseDate": "2023-09",
+      "eolDate": "2028-09",
+      "eolEstimated": false,
+      "images": [
+        { "image": "java", "variant": "21-trixie" },
+        { "image": "java", "variant": "21-bookworm" }
+      ],
+      "evidence": "| Microsoft Build of OpenJDK | 21 LTS | Sep 2023 | Earliest: Sep 2028 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "java-25",
+      "platform": "Microsoft Build of OpenJDK",
+      "version": "25 LTS",
+      "status": "supported",
+      "releaseDate": "2025-09",
+      "eolDate": "2030-09",
+      "eolEstimated": false,
+      "images": [
+        { "image": "java", "variant": "25-trixie" },
+        { "image": "java", "variant": "25-bookworm" }
+      ],
+      "evidence": "| Microsoft Build of OpenJDK | 25 LTS | Sep 2025 | Earliest: Sep 2030 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "java-29",
+      "platform": "Microsoft Build of OpenJDK",
+      "version": "29 LTS (planned)",
+      "status": "unknown",
+      "releaseDate": "2027-09",
+      "eolDate": "2032-09",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| Microsoft Build of OpenJDK | 29 LTS (planned) | Sep 2027 (planned) | Earliest: Sep 2032 (projected) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "nodejs-20",
+      "platform": "Node.js",
+      "version": "20 LTS",
+      "status": "eol",
+      "releaseDate": "2023-04",
+      "eolDate": "2026-04-30",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>[Node.js](https://github.com/nodejs/Release/blob/main/schedule.json)</s> | <s>20 LTS</s> | <s>Apr 2023</s> | <s>Apr 30, 2026 — EOL</s> | <s>No longer configured</s> |"
+    },
+    {
+      "id": "nodejs-22",
+      "platform": "Node.js",
+      "version": "22 LTS",
+      "status": "supported",
+      "releaseDate": "2024-04",
+      "eolDate": "2027-04-30",
+      "eolEstimated": false,
+      "images": [
+        { "image": "javascript-node", "variant": "22-trixie" },
+        { "image": "javascript-node", "variant": "22-bookworm" },
+        { "image": "typescript-node", "variant": "22-trixie" },
+        { "image": "typescript-node", "variant": "22-bookworm" }
+      ],
+      "evidence": "| Node.js | 22 LTS | Apr 2024 | Apr 30, 2027 | JavaScript and TypeScript images configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "nodejs-24",
+      "platform": "Node.js",
+      "version": "24 LTS",
+      "status": "supported",
+      "releaseDate": "2025-05",
+      "eolDate": "2028-04-30",
+      "eolEstimated": false,
+      "images": [
+        { "image": "javascript-node", "variant": "24-trixie" },
+        { "image": "javascript-node", "variant": "24-bookworm" },
+        { "image": "typescript-node", "variant": "24-trixie" },
+        { "image": "typescript-node", "variant": "24-bookworm" }
+      ],
+      "evidence": "| Node.js | 24 LTS | May 2025 | Apr 30, 2028 | JavaScript and TypeScript images configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "nodejs-26",
+      "platform": "Node.js",
+      "version": "26 LTS",
+      "status": "supported",
+      "releaseDate": "2026-05",
+      "eolDate": "2029-04-30",
+      "eolEstimated": false,
+      "images": [
+        { "image": "javascript-node", "variant": "26-trixie" },
+        { "image": "javascript-node", "variant": "26-bookworm" },
+        { "image": "typescript-node", "variant": "26-trixie" },
+        { "image": "typescript-node", "variant": "26-bookworm" }
+      ],
+      "evidence": "| Node.js | 26 LTS | May 2026 | Apr 30, 2029 | JavaScript and TypeScript images configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "nodejs-27",
+      "platform": "Node.js",
+      "version": "27 (planned LTS)",
+      "status": "unknown",
+      "releaseDate": "2027-04",
+      "eolDate": "2030-04-30",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| Node.js | 27 (planned LTS) | Apr 2027 (planned) | Apr 30, 2030 (projected) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "php-8.2",
+      "platform": "PHP",
+      "version": "8.2",
+      "status": "supported",
+      "releaseDate": "2022-12",
+      "eolDate": "2026-12-31",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| [PHP](https://www.php.net/supported-versions.php) | 8.2 | Dec 2022 | Dec 31, 2026 | No longer configured, although upstream security support continues until EOL |"
+    },
+    {
+      "id": "php-8.3",
+      "platform": "PHP",
+      "version": "8.3",
+      "status": "supported",
+      "releaseDate": "2023-11",
+      "eolDate": "2027-12-31",
+      "eolEstimated": false,
+      "images": [
+        { "image": "php", "variant": "8.3-apache-trixie" },
+        { "image": "php", "variant": "8.3-apache-bookworm" }
+      ],
+      "evidence": "| PHP | 8.3 | Nov 2023 | Dec 31, 2027 | Configured Apache variants for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "php-8.4",
+      "platform": "PHP",
+      "version": "8.4",
+      "status": "supported",
+      "releaseDate": "2024-11",
+      "eolDate": "2028-12-31",
+      "eolEstimated": false,
+      "images": [
+        { "image": "php", "variant": "8.4-apache-trixie" },
+        { "image": "php", "variant": "8.4-apache-bookworm" }
+      ],
+      "evidence": "| PHP | 8.4 | Nov 2024 | Dec 31, 2028 | Configured Apache variants for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "php-8.5",
+      "platform": "PHP",
+      "version": "8.5",
+      "status": "supported",
+      "releaseDate": "2025-11",
+      "eolDate": "2029-12-31",
+      "eolEstimated": false,
+      "images": [
+        { "image": "php", "variant": "8.5-apache-trixie" },
+        { "image": "php", "variant": "8.5-apache-bookworm" }
+      ],
+      "evidence": "| PHP | 8.5 | Nov 2025 | Dec 31, 2029 | Configured Apache variants for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "php-8.6",
+      "platform": "PHP",
+      "version": "8.6",
+      "status": "supported",
+      "releaseDate": "2026-11-19",
+      "eolDate": "2030-12-31",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| PHP | 8.6 | Nov 19, 2026 | Dec 31, 2030 (projected) | Released upstream; not yet configured |"
+    },
+    {
+      "id": "python-3.9",
+      "platform": "Python",
+      "version": "3.9",
+      "status": "eol",
+      "releaseDate": "2020-10",
+      "eolDate": "2025-10",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>[Python](https://devguide.python.org/versions/)</s> | <s>3.9</s> | <s>Oct 2020</s> | <s>Oct 2025 — EOL</s> | <s>No longer configured</s> |"
+    },
+    {
+      "id": "python-3.10",
+      "platform": "Python",
+      "version": "3.10",
+      "status": "eol",
+      "releaseDate": "2021-10",
+      "eolDate": "2026-10-01",
+      "eolEstimated": false,
+      "images": [
+        { "image": "python", "variant": "3.10-trixie" },
+        { "image": "python", "variant": "3.10-bookworm" }
+      ],
+      "evidence": "| Python | 3.10 | Oct 2021 | Oct 1, 2026 — EOL | Still configured in [`python`](https://github.com/devcontainers/images/tree/main/src/python); should be phased out |"
+    },
+    {
+      "id": "python-3.11",
+      "platform": "Python",
+      "version": "3.11",
+      "status": "supported",
+      "releaseDate": "2022-10",
+      "eolDate": "2027-10",
+      "eolEstimated": false,
+      "images": [
+        { "image": "python", "variant": "3.11-trixie" },
+        { "image": "python", "variant": "3.11-bookworm" }
+      ],
+      "evidence": "| Python | 3.11 | Oct 2022 | Oct 2027 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "python-3.12",
+      "platform": "Python",
+      "version": "3.12",
+      "status": "supported",
+      "releaseDate": "2023-10",
+      "eolDate": "2028-10",
+      "eolEstimated": false,
+      "images": [
+        { "image": "python", "variant": "3.12-trixie" },
+        { "image": "python", "variant": "3.12-bookworm" }
+      ],
+      "evidence": "| Python | 3.12 | Oct 2023 | Oct 2028 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "python-3.13",
+      "platform": "Python",
+      "version": "3.13",
+      "status": "supported",
+      "releaseDate": "2024-10",
+      "eolDate": "2029-10",
+      "eolEstimated": false,
+      "images": [
+        { "image": "python", "variant": "3.13-trixie" },
+        { "image": "python", "variant": "3.13-bookworm" }
+      ],
+      "evidence": "| Python | 3.13 | Oct 2024 | Oct 2029 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "python-3.14",
+      "platform": "Python",
+      "version": "3.14",
+      "status": "supported",
+      "releaseDate": "2025-10",
+      "eolDate": "2030-10",
+      "eolEstimated": false,
+      "images": [
+        { "image": "python", "variant": "3.14-trixie" },
+        { "image": "python", "variant": "3.14-bookworm" }
+      ],
+      "evidence": "| Python | 3.14 | Oct 2025 | Oct 2030 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "python-3.15",
+      "platform": "Python",
+      "version": "3.15",
+      "status": "supported",
+      "releaseDate": "2026-10",
+      "eolDate": "2031-10",
+      "eolEstimated": false,
+      "images": [
+        { "image": "python", "variant": "3.15-trixie" },
+        { "image": "python", "variant": "3.15-bookworm" }
+      ],
+      "evidence": "| Python | 3.15 | Oct 2026 | Oct 2031 | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "python-3.16",
+      "platform": "Python",
+      "version": "3.16",
+      "status": "unknown",
+      "releaseDate": "2027-10-05",
+      "eolDate": "2032-10",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| Python | 3.16 | Oct 5, 2027 (planned) | Oct 2032 (projected) | Upcoming; not yet configured |"
+    },
+    {
+      "id": "ruby-3.2",
+      "platform": "Ruby",
+      "version": "3.2",
+      "status": "eol",
+      "releaseDate": "2022-12",
+      "eolDate": "2026-03",
+      "eolEstimated": false,
+      "images": [],
+      "evidence": "| <s>[Ruby](https://www.ruby-lang.org/en/downloads/branches/)</s> | <s>3.2</s> | <s>Dec 2022</s> | <s>Mar 2026 — EOL</s> | <s>No longer configured</s> |"
+    },
+    {
+      "id": "ruby-3.3",
+      "platform": "Ruby",
+      "version": "3.3",
+      "status": "supported",
+      "releaseDate": "2023-12",
+      "eolDate": "2027-03",
+      "eolEstimated": true,
+      "images": [
+        { "image": "ruby", "variant": "3.3-trixie" },
+        { "image": "ruby", "variant": "3.3-bookworm" },
+        { "image": "jekyll", "variant": "3.3-bookworm" }
+      ],
+      "evidence": "| Ruby | 3.3 | Dec 2023 | Mar 2027, estimated | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "ruby-3.4",
+      "platform": "Ruby",
+      "version": "3.4",
+      "status": "supported",
+      "releaseDate": "2024-12",
+      "eolDate": "2028-03",
+      "eolEstimated": true,
+      "images": [
+        { "image": "jekyll", "variant": "3.4-bookworm" }
+      ],
+      "evidence": "| Ruby | 3.4 | Dec 2024 | Mar 2028, estimated | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "ruby-4.0",
+      "platform": "Ruby",
+      "version": "4.0",
+      "status": "supported",
+      "releaseDate": "2025-12",
+      "eolDate": "2029-03",
+      "eolEstimated": true,
+      "images": [
+        { "image": "ruby", "variant": "4.0-trixie" }
+      ],
+      "evidence": "| Ruby | 4.0 | Dec 2025 | Mar 2029, estimated | Configured for `trixie` and `bookworm` |"
+    },
+    {
+      "id": "ruby-4.1",
+      "platform": "Ruby",
+      "version": "4.1",
+      "status": "unknown",
+      "releaseDate": "2026-12",
+      "eolDate": "2030-03",
+      "eolEstimated": true,
+      "images": [],
+      "evidence": "| Ruby | 4.1 | Dec 2026 (planned) | Mar 2030 (projected) | Upcoming; not yet configured |"
+    }
+  ]
+}
