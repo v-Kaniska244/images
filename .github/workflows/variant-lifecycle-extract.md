@@ -13,6 +13,9 @@ permissions:
 tools:
   edit:
   github:
+    min-integrity: approved
+    trusted-users:
+      - v-Kaniska244
     toolsets: [discussions]
     allowed:
       - get_discussion
@@ -29,6 +32,7 @@ safe-outputs:
 # Update the checked-in lifecycle data
 
 The repository's lifecycle source of truth is Discussion #24:
+
 https://github.com/v-Kaniska244/images/discussions/24
 
 Use the GitHub Discussions tools to read the discussion and all of its comments.
@@ -65,7 +69,9 @@ Write the complete result to this regular repository file:
 
 `.github/variant-lifecycle/versions.json`
 
-The file must conform exactly to `.github/variant-lifecycle/versions.schema.json`.
+The file must conform exactly to
+`.github/variant-lifecycle/versions.schema.json`.
+
 Do not write temporary output files, modify the schema, change manifests, or
 modify workflow files. If the source is missing, ambiguous, contradictory, or
 cannot be represented without guessing, leave the working tree unchanged and
