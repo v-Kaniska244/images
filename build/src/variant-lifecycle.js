@@ -84,8 +84,8 @@ function validateVersions(input) {
         fail(`schemaVersion must be ${SCHEMA_VERSION}`);
     }
     ensureObject(input.source, 'source');
-    if (input.source.discussionNumber !== 24) {
-        fail('source.discussionNumber must be 24');
+    if (input.source.discussionNumber !== 1464) {
+        fail('source.discussionNumber must be 1464');
     }
     for (const field of ['url', 'updatedAt', 'retrievedAt']) {
         if (typeof input.source[field] !== 'string' || input.source[field].length === 0) {
@@ -180,7 +180,9 @@ function loadManifests(repoRoot) {
             continue;
         }
         const manifest = readJson(manifestPath);
-        const variants = manifest.variants === null ? [null] : manifest.variants;
+        const variants = manifest.variants === undefined || manifest.variants === null
+            ? [null]
+            : manifest.variants;
         if (!Array.isArray(variants)) {
             fail(`${manifestPath}: variants must be an array or null`);
         }
