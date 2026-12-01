@@ -84,8 +84,8 @@ function validateVersions(input) {
         fail(`schemaVersion must be ${SCHEMA_VERSION}`);
     }
     ensureObject(input.source, 'source');
-    if (input.source.discussionNumber !== 1464) {
-        fail('source.discussionNumber must be 1464');
+    if (input.source.discussionNumber !== 24) {
+        fail('source.discussionNumber must be 24');
     }
     for (const field of ['url', 'updatedAt', 'retrievedAt']) {
         if (typeof input.source[field] !== 'string' || input.source[field].length === 0) {
