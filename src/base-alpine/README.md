@@ -9,7 +9,7 @@
 | *Categories* | Core, Other |
 | *Image type* | Dockerfile |
 | *Published images* | mcr.microsoft.com/devcontainers/base:alpine |
-| *Available image variants* | alpine-3.23, alpine-3.22, alpine-3.21 ([full list](https://mcr.microsoft.com/v2/devcontainers/base/tags/list)) |
+| *Available image variants* | alpine-3.23, alpine-3.22 ([full list](https://mcr.microsoft.com/v2/devcontainers/base/tags/list)) |
 | *Published image architecture(s)* | x86-64, aarch64/arm64 |
 | *Container host OS support* | Linux, macOS, Windows |
 | *Container OS* | Alpine Linux |
@@ -24,7 +24,6 @@ You can also directly reference pre-built versions of `.devcontainer/Dockerfile`
 - `mcr.microsoft.com/devcontainers/base:alpine` (latest)
 - `mcr.microsoft.com/devcontainers/base:alpine-3.23`
 - `mcr.microsoft.com/devcontainers/base:alpine-3.22`
-- `mcr.microsoft.com/devcontainers/base:alpine-3.21`
 
 
 Refer to [this guide](https://containers.dev/guide/dockerfile) for more details.
