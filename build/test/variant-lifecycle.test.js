@@ -27,7 +27,9 @@ function versions(records, updatedAt = '2026-02-20T00:00:00Z') {
             discussionNumber: 24,
             url: 'https://github.com/v-Kaniska244/images/discussions/24',
             updatedAt,
-            retrievedAt: '2026-03-01T00:00:00Z'
+            retrievedAt: '2026-03-01T00:00:00Z',
+            commentId: 'comment-id',
+            commentUrl: 'https://github.com/v-Kaniska244/images/discussions/24#discussioncomment-comment-id'
         },
         records
     };
@@ -63,6 +65,22 @@ test('rejects duplicate IDs and invalid lifecycle states', () => {
     };
     assert.throws(() => validateVersions(versions([record, record])), /duplicate record id/);
     assert.throws(() => validateVersions(versions([{ ...record, id: 'bad', status: 'maybe' }])), /status must be one of/);
+});
+
+test('requires source discussion comment metadata', () => {
+    const input = versions([]);
+    input.records.push({
+        id: 'node-20',
+        platform: 'Node.js',
+        version: '20',
+        status: 'supported',
+        releaseDate: '2023',
+        eolDate: null,
+        images: [],
+        evidence: 'row'
+    });
+    delete input.source.commentId;
+    assert.throws(() => validateVersions(input), /source.commentId must be a non-empty string/);
 });
 
 test('compares supported, EOL, unlisted, deprecated, and stale variants', () => {

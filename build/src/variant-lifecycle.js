@@ -87,7 +87,7 @@ function validateVersions(input) {
     if (input.source.discussionNumber !== 24) {
         fail('source.discussionNumber must be 24');
     }
-    for (const field of ['url', 'updatedAt', 'retrievedAt']) {
+    for (const field of ['url', 'updatedAt', 'retrievedAt', 'commentId', 'commentUrl']) {
         if (typeof input.source[field] !== 'string' || input.source[field].length === 0) {
             fail(`source.${field} must be a non-empty string`);
         }
