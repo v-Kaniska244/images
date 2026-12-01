@@ -6,7 +6,7 @@
 
 ## Variant lifecycle report
 
-- Discussion #1464 is the lifecycle source. The scheduled gh-aw extraction
+- Discussion #24 is the lifecycle source. The scheduled gh-aw extraction
   workflow interprets its semi-structured tables and proposes the checked-in
   `.github/variant-lifecycle/versions.json`; its JSON Schema is validated before
   the deterministic report compares it with non-deprecated `src/*/manifest.json`

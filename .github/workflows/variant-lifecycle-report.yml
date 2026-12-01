@@ -22,20 +22,10 @@ jobs:
       contents: read
       issues: write
     steps:
-      - name: Generate repository automation token
-        id: app-token
-        uses: actions/create-github-app-token@v3.4.0
-        with:
-          app-id: ${{ vars.DEVCONTAINERS_REPO_AUTOMATION_ID }}
-          private-key: ${{ secrets.DEVCONTAINERS_REPO_AUTOMATION_PRIVATE_KEY }}
-          repositories: ${{ github.repository }}
-          permission-contents: read
-          permission-issues: write
-
       - name: Checkout
         uses: actions/checkout@v6
         with:
-          token: ${{ steps.app-token.outputs.token }}
+          github-token: ${{ github.token }}
 
       - name: Validate lifecycle JSON schema
         run: |
@@ -62,7 +52,7 @@ jobs:
       - name: Update lifecycle report issue
         uses: actions/github-script@v9
         with:
-          github-token: ${{ steps.app-token.outputs.token }}
+          github-token: ${{ github.token }}
           script: |
             const fs = require('fs');
             const marker = '<!-- devcontainers-variant-lifecycle-report:v1 -->';

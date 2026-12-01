@@ -24,8 +24,8 @@ function versions(records, updatedAt = '2026-02-20T00:00:00Z') {
     return {
         schemaVersion: 1,
         source: {
-            discussionNumber: 1464,
-            url: 'https://github.com/devcontainers/images/discussions/1464',
+            discussionNumber: 24,
+            url: 'https://github.com/v-Kaniska244/images/discussions/24',
             updatedAt,
             retrievedAt: '2026-03-01T00:00:00Z'
         },

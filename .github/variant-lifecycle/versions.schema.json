@@ -26,11 +26,11 @@
       ],
       "properties": {
         "discussionNumber": {
-          "const": 1464
+          "const": 24
         },
         "url": {
           "type": "string",
-          "pattern": "^https://github\\.com/devcontainers/images/discussions/1464$"
+          "pattern": "^https://github\\.com/v-Kaniska244/images/discussions/24$"
         },
         "updatedAt": {
           "type": "string",
@@ -46,7 +46,7 @@
         },
         "commentUrl": {
           "type": "string",
-          "pattern": "^https://github\\.com/devcontainers/images/discussions/1464#discussioncomment-[^\\s]+$"
+          "pattern": "^https://github\\.com/v-Kaniska244/images/discussions/24#discussioncomment-[^\\s]+$"
         }
       }
     },

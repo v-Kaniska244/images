@@ -10,9 +10,6 @@ permissions:
   contents: read
   discussions: read
   copilot-requests: write
-github-app:
-  client-id: ${{ vars.DEVCONTAINERS_REPO_AUTOMATION_ID }}
-  private-key: ${{ secrets.DEVCONTAINERS_REPO_AUTOMATION_PRIVATE_KEY }}
 tools:
   edit:
   github:
@@ -21,9 +18,6 @@ tools:
       - get_discussion
       - get_discussion_comments
 safe-outputs:
-  github-app:
-    client-id: ${{ vars.DEVCONTAINERS_REPO_AUTOMATION_ID }}
-    private-key: ${{ secrets.DEVCONTAINERS_REPO_AUTOMATION_PRIVATE_KEY }}
   create-pull-request:
     draft: true
     title-prefix: "[variant-lifecycle] "
@@ -34,8 +28,8 @@ safe-outputs:
 
 # Update the checked-in lifecycle data
 
-The repository's lifecycle source of truth is Discussion #1464:
-https://github.com/devcontainers/images/discussions/1464
+The repository's lifecycle source of truth is Discussion #24:
+https://github.com/v-Kaniska244/images/discussions/24
 
 Use the GitHub Discussions tools to read the discussion and all of its comments.
 Do not use external EOL services, web search, or a deterministic parser. The
