@@ -12,10 +12,10 @@ permissions:
   copilot-requests: write
 tools:
   edit:
+  bash: false
+  cli-proxy: false
   github:
-    min-integrity: approved
-    trusted-users:
-      - v-Kaniska244
+    min-integrity: none
     toolsets: [discussions]
     allowed:
       - get_discussion
