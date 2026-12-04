@@ -25,7 +25,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Validate lifecycle JSON schema
         if: ${{ hashFiles('.github/variant-lifecycle/versions.json') != '' }}
         run: |
